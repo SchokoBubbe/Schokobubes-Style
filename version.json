@@ -1,0 +1,16 @@
+{
+    "version":  "1.3.3",
+    "minecraft":  "1.21.11",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.3.3.jar",
+    "sha256":  "ba03d3e70819898ac99cb2f94a1c708c0b4ac18f977112debe1635fa34c328ad",
+    "changes":  [
+                    "Auto-Update jetzt wie bei DonoAlert (version.json, mit Prüfsumme)",
+                    "Update-Knopf unten links im Style-Menü",
+                    "Neues Update sieht man am SchokoBube-Knopf im Titel- und Pausenmenü",
+                    "Update-Nachricht im Chat mit Liste, was neu ist",
+                    "Hotkey im Menü wählen, eigener Reiter Styles in der Steuerung",
+                    "Mod-Menü öffnet das Style-Menü",
+                    "Blöcke in 3D, Anker wird komplett ersetzt",
+                    "Ziele per Ziehen sortieren"
+                ]
+}
