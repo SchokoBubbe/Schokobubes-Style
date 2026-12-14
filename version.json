@@ -1,10 +1,11 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.4.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.4.0.jar",
-    "sha256":  "06732f115e83f3f18e77f0123da4434bdeb8524e341d248468bddc83fdf36cd7",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.4.1.jar",
+    "sha256":  "a8f8c459c906e7d3ae6ba39dcc0b4e747bc410645a3a1c2c1df163cdb69982e0",
     "changes":  [
-                    "Hintergrundfarbe des Menüs wählbar (Schoko, Nacht, Lila, Rosa, Wald, Kirsche, Ozean, Schwarz)",
+                    "Auto-Update repariert: das Update wird jetzt nach dem Schließen von Minecraft wirklich installiert",
+                    "Hintergrundfarbe des Menüs wählbar",
                     "Neuer Tab Socials: Twitch und TikTok von SchokoBubbe"
                 ]
 }
