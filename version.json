@@ -1,11 +1,10 @@
 {
-    "version":  "1.6.0",
+    "version":  "1.6.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.6.0.jar",
-    "sha256":  "f4084c4edc2c5f9fb650e0c27df1ceb6eab8d69eb0d13968b0e3bb3976e1a6d0",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.6.1.jar",
+    "sha256":  "5cbc77980fdcf6ed48dd118a503eecc85c59cf0b54f82fa2b9e951d2217cb59f",
     "changes":  [
-                    "Echte Vorschaubilder: Pack-Items werden so gezeigt, wie sie im Spiel aussehen (3D-Modelle, animierte Totems ...)",
-                    "Neue Bereiche für ganze Pack-Teile: Verzauberungs-Glanz, Sounds, Partikel, GUI, Himmel, Rüstung, Schrift, Block-Umrisse, alle Blöcke/Items",
-                    "Packs mit eigenen 3D-Modellen (z. B. Warden-Pack) werden übernommen"
+                    "Bereiche (Partikel, GUI, Himmel ...) zeigen jetzt für jedes Pack eine sichtbare Vorschau: die 4 deutlichsten Bilder als Collage",
+                    "Packs ohne Bilder (z. B. nur Sounds) zeigen das Symbol des Bereichs"
                 ]
 }
