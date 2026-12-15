@@ -1,14 +1,14 @@
 {
-    "version":  "1.7.0",
+    "version":  "1.8.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.7.0.jar",
-    "sha256":  "a24c774fd425312b523ee518a5bdc7792cc3531e09640f7036b3e9ad13b763cb",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.8.0.jar",
+    "sha256":  "1ba2d28e7d981fc9268387a6831cdd4ec9916b254eaab42818a9266670710253",
     "changes":  [
-                    "Ziele-Liste und \u0027Standard\u0027 zeigen immer die Original-Items, egal welche Packs aktiv sind",
-                    "End-Kristalle aus Packs als 3D-Kristall oder 2D-Item - keine flachen Textur-Karten mehr",
-                    "Rüstungen werden auf einem Rüstungsständer gezeigt (in einer Welt)",
-                    "GUI-Farbe wählbar (Schoko, Grau, Schwarz, Lila, Rosa, Blau, Grün, Rot, Türkis, Weiß)",
-                    "Einstellungen schöner: Farbfelder statt Knöpfe, Pack-Liste mit Bildern und Anzahl Texturen",
-                    "Maskottchen-Schalter entfernt (das Maskottchen bleibt)"
+                    "Rüstung aufgeteilt: eigener Tab für Netherite-Rüstung und für Diamant-Rüstung (auf Rüstungsständer)",
+                    "Partikel richtig sichtbar (die wichtigsten PvP-Partikel auf dunklem Hintergrund)",
+                    "Himmel zeigt den echten Himmel mit Sonne, Wolken oder Skybox",
+                    "GUI \u0026 Hotbar als kleine Spielszene: Hotbar, Herzen, Hunger, XP und Fadenkreuz",
+                    "Verzauberungs-Glanz schöner: leuchtendes Schwert in der Farbe des Packs",
+                    "Neuer Tab \u0027Aussehen\u0027 mit fertigen Looks, Farbfeldern und Live-Vorschau"
                 ]
 }
