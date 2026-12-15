@@ -1,10 +1,14 @@
 {
-    "version":  "1.6.1",
+    "version":  "1.7.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.6.1.jar",
-    "sha256":  "5cbc77980fdcf6ed48dd118a503eecc85c59cf0b54f82fa2b9e951d2217cb59f",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.7.0.jar",
+    "sha256":  "a24c774fd425312b523ee518a5bdc7792cc3531e09640f7036b3e9ad13b763cb",
     "changes":  [
-                    "Bereiche (Partikel, GUI, Himmel ...) zeigen jetzt für jedes Pack eine sichtbare Vorschau: die 4 deutlichsten Bilder als Collage",
-                    "Packs ohne Bilder (z. B. nur Sounds) zeigen das Symbol des Bereichs"
+                    "Ziele-Liste und \u0027Standard\u0027 zeigen immer die Original-Items, egal welche Packs aktiv sind",
+                    "End-Kristalle aus Packs als 3D-Kristall oder 2D-Item - keine flachen Textur-Karten mehr",
+                    "Rüstungen werden auf einem Rüstungsständer gezeigt (in einer Welt)",
+                    "GUI-Farbe wählbar (Schoko, Grau, Schwarz, Lila, Rosa, Blau, Grün, Rot, Türkis, Weiß)",
+                    "Einstellungen schöner: Farbfelder statt Knöpfe, Pack-Liste mit Bildern und Anzahl Texturen",
+                    "Maskottchen-Schalter entfernt (das Maskottchen bleibt)"
                 ]
 }
