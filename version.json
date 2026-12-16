@@ -1,12 +1,9 @@
 {
-    "version":  "1.9.1",
+    "version":  "1.9.2",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.9.1.jar",
-    "sha256":  "49a0634cd8f184d66360cee1215cb989d6b1b47c63d9f1a13b744c1f4d743f05",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.9.2.jar",
+    "sha256":  "f171c1ddc744bb44eaa00fb9212ab01b66b7975ce62ac0c94e2f41df7611e3d8",
     "changes":  [
-                    "Rüstung: alte Packs (models/armor) werden ins neue 1.21-Format umgewandelt - angewendete Rüstung ist jetzt wirklich im Spiel zu sehen",
-                    "Rüstung wird immer auf einem Rüstungsständer gezeigt, auch im Hauptmenü ohne Welt",
-                    "Glanz-Vorschau neu: animiertes Schwert mit wanderndem Glanz und Funkeln, auch dunkle Glanz-Packs gut sichtbar",
-                    "Fehlende Hosen-Ebene bei manchen Rüstungs-Vorschauen behoben"
+                    "Alle Rüstungs-Packs auf dem Rüstungsständer - auch Packs, die nur die Item-Bilder ändern (mit dem Item unten rechts)"
                 ]
 }
