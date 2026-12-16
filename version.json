@@ -1,14 +1,12 @@
 {
-    "version":  "1.9.0",
+    "version":  "1.9.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.9.0.jar",
-    "sha256":  "aa5ae768d7eb3156d174222938385c26c662fca40ea77707805332a83b3c5c3b",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.9.1.jar",
+    "sha256":  "49a0634cd8f184d66360cee1215cb989d6b1b47c63d9f1a13b744c1f4d743f05",
     "changes":  [
-                    "Rechtsklick auf eine Kachel zeigt sie groß - Rüstung auf dem Rüstungsständer drehbar mit der Maus",
-                    "\u0027Ziele\u0027 heißt jetzt \u0027Deine Items\u0027",
-                    "Sprache wählbar: Deutsch oder Englisch (Einstellungen)",
-                    "Packs mit einem zweiten Zip darin werden automatisch entpackt",
-                    "Pack-Liste zeigt jetzt Bilder, Modelle und Sounds statt \u00270 Texturen\u0027",
-                    "Aussehen-Tab: Vorschau als Fenster, aktiver Look mit Haken, Infozeile"
+                    "Rüstung: alte Packs (models/armor) werden ins neue 1.21-Format umgewandelt - angewendete Rüstung ist jetzt wirklich im Spiel zu sehen",
+                    "Rüstung wird immer auf einem Rüstungsständer gezeigt, auch im Hauptmenü ohne Welt",
+                    "Glanz-Vorschau neu: animiertes Schwert mit wanderndem Glanz und Funkeln, auch dunkle Glanz-Packs gut sichtbar",
+                    "Fehlende Hosen-Ebene bei manchen Rüstungs-Vorschauen behoben"
                 ]
 }
