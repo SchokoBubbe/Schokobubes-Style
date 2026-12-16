@@ -1,14 +1,14 @@
 {
-    "version":  "1.8.0",
+    "version":  "1.9.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.8.0.jar",
-    "sha256":  "1ba2d28e7d981fc9268387a6831cdd4ec9916b254eaab42818a9266670710253",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.9.0.jar",
+    "sha256":  "aa5ae768d7eb3156d174222938385c26c662fca40ea77707805332a83b3c5c3b",
     "changes":  [
-                    "Rüstung aufgeteilt: eigener Tab für Netherite-Rüstung und für Diamant-Rüstung (auf Rüstungsständer)",
-                    "Partikel richtig sichtbar (die wichtigsten PvP-Partikel auf dunklem Hintergrund)",
-                    "Himmel zeigt den echten Himmel mit Sonne, Wolken oder Skybox",
-                    "GUI \u0026 Hotbar als kleine Spielszene: Hotbar, Herzen, Hunger, XP und Fadenkreuz",
-                    "Verzauberungs-Glanz schöner: leuchtendes Schwert in der Farbe des Packs",
-                    "Neuer Tab \u0027Aussehen\u0027 mit fertigen Looks, Farbfeldern und Live-Vorschau"
+                    "Rechtsklick auf eine Kachel zeigt sie groß - Rüstung auf dem Rüstungsständer drehbar mit der Maus",
+                    "\u0027Ziele\u0027 heißt jetzt \u0027Deine Items\u0027",
+                    "Sprache wählbar: Deutsch oder Englisch (Einstellungen)",
+                    "Packs mit einem zweiten Zip darin werden automatisch entpackt",
+                    "Pack-Liste zeigt jetzt Bilder, Modelle und Sounds statt \u00270 Texturen\u0027",
+                    "Aussehen-Tab: Vorschau als Fenster, aktiver Look mit Haken, Infozeile"
                 ]
 }
