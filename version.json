@@ -4,6 +4,12 @@
     "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.1.jar",
     "sha256":  "ae9f2ae224c79fc87557a9c0e7b53f80eaeff2b67c4186142f0eb900a6978422",
     "changes":  [
-                    "Updates werden jetzt auch im laufenden Spiel gefunden (alle 10 Minuten und beim Öffnen von Titel-/Pausemenü)"
+                    "Updates werden jetzt auch im laufenden Spiel gefunden",
+                    "Glint: 9 fertige Glints + eigene Glints mit Farbviereck",
+                    "Neuer Tab Sounds: Hit-, Damage- und Totem-Sounds ändern (Clap, Ding, Applaus …)",
+                    "Configs: anlegen, wechseln und per Code, Datei oder Mod-.jar teilen",
+                    "Shift+Rechtsklick: Items und Texturen umbenennen",
+                    "Liquid Glass in den Einstellungen: abgerundete Glas-Optik",
+                    "Fix: Tooltips werden nicht mehr von Text darunter durchschienen"
                 ]
 }
