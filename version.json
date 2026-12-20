@@ -1,15 +1,15 @@
 {
-    "version":  "1.10.1",
+    "version":  "1.10.2",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.1.jar",
-    "sha256":  "ae9f2ae224c79fc87557a9c0e7b53f80eaeff2b67c4186142f0eb900a6978422",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.2.jar",
+    "sha256":  "5f14bff58da4211801f0c52981de94750f9b16bfb67b44326517083a3597d246",
     "changes":  [
-                    "Updates werden jetzt auch im laufenden Spiel gefunden",
+                    "Liquid Glass übernimmt jetzt deine GUI-Farbe (Kacheln, Knöpfe, Ränder, Tooltips)",
+                    "Sounds: Lautstärke-Regler für Hit-, Damage- und Totem-Sounds (auch für Standard)",
+                    "Updates werden auch im laufenden Spiel gefunden",
                     "Glint: 9 fertige Glints + eigene Glints mit Farbviereck",
-                    "Neuer Tab Sounds: Hit-, Damage- und Totem-Sounds ändern (Clap, Ding, Applaus …)",
-                    "Configs: anlegen, wechseln und per Code, Datei oder Mod-.jar teilen",
-                    "Shift+Rechtsklick: Items und Texturen umbenennen",
-                    "Liquid Glass in den Einstellungen: abgerundete Glas-Optik",
-                    "Fix: Tooltips werden nicht mehr von Text darunter durchschienen"
+                    "Neuer Tab Sounds: Clap, Ding, Applaus … + eigene .ogg",
+                    "Configs anlegen, wechseln und per Code, Datei oder Mod-.jar teilen",
+                    "Shift+Rechtsklick: Items und Texturen umbenennen"
                 ]
 }
