@@ -1,15 +1,9 @@
 {
-    "version":  "1.10.0",
+    "version":  "1.10.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.0.jar",
-    "sha256":  "e16f35aa63de9deddce1612e1bd5106cef53d7291b08c23b038a47cf66c39e05",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.1.jar",
+    "sha256":  "ae9f2ae224c79fc87557a9c0e7b53f80eaeff2b67c4186142f0eb900a6978422",
     "changes":  [
-                    "Glint heißt jetzt nur noch Glint – mit 9 fertigen Glints (stärker, schneller, Regenbogen …)",
-                    "Eigene Glints bauen: Farbviereck, Tempo, Stärke, Helligkeit",
-                    "Neuer Tab Sounds: Hit-, Damage- und Totem-Sounds ändern (Clap, Ding, Applaus …) + eigene .ogg",
-                    "Configs: mehrere Configs anlegen, wechseln und per Code, Datei oder Mod-.jar teilen",
-                    "Shift+Rechtsklick: Items und Texturen umbenennen (Item-Name gilt auch im Spiel)",
-                    "Liquid Glass in den Einstellungen: abgerundete Glas-Optik, an/aus + Rundung",
-                    "Fix: Tooltips werden nicht mehr von Text darunter durchschienen"
+                    "Updates werden jetzt auch im laufenden Spiel gefunden (alle 10 Minuten und beim Öffnen von Titel-/Pausemenü)"
                 ]
 }
