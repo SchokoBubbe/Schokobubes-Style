@@ -1,10 +1,9 @@
 {
-    "version":  "1.12.4",
+    "version":  "1.12.5",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.4.jar",
-    "sha256":  "18923711875436acd2e0b98074d247c440d13077ce4df732b0da68161d50f86c",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.5.jar",
+    "sha256":  "a29f16d276c877bc6a89c7cdc4ef3b69c2d925bab7bdf6529a08a5ab9376c7ee",
     "changes":  [
-                    "Eigener Glint ignoriert jetzt Minecrafts Glint-Tempo und -Stärke (Barrierefreiheit) - es gilt nur, was du in der Mod einstellst",
-                    "Minecrafts eigene Glint-Einstellungen werden nicht mehr verstellt; bei Standard-Glint gelten sie wie gewohnt"
+                    "Glint-Tab: links oben Live-Vorschau mit Diamant-Rüstung auf einem Rüstungsständer - so sieht dein Glint auf Rüstung im Spiel aus"
                 ]
 }
