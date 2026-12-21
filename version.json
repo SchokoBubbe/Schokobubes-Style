@@ -1,9 +1,11 @@
 {
-    "version":  "1.12.5",
+    "version":  "1.12.6",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.5.jar",
-    "sha256":  "a29f16d276c877bc6a89c7cdc4ef3b69c2d925bab7bdf6529a08a5ab9376c7ee",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.6.jar",
+    "sha256":  "d5a1699d19a1e999be13fca0fefbe9b7893e347cd6a28906d495dc17b516f1d5",
     "changes":  [
-                    "Glint-Tab: links oben Live-Vorschau mit Diamant-Rüstung auf einem Rüstungsständer - so sieht dein Glint auf Rüstung im Spiel aus"
+                    "Totem-Höhe/-Größe wirkt jetzt auch bei Server-Totems (eigene Items mit Totem-Wirkung)",
+                    "Totems-Tab zeigt an, ob die Anpassung auf dein Totem wirkt",
+                    "Info-Kasten im Totems-Tab entfernt"
                 ]
 }
