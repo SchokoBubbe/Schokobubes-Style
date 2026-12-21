@@ -1,12 +1,10 @@
 {
-    "version":  "1.12.0",
+    "version":  "1.12.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.0.jar",
-    "sha256":  "815efcfcdf038ce62869d5c951a09efdfb13196998a4364b7acb29a64aaa622f",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.1.jar",
+    "sha256":  "ebf0b8e4b6ec31ff1975e7d13bb4ef2106f0054401dcd1ea568ad2141c5f1d02",
     "changes":  [
-                    "Neuer Farbwähler (Farbfeld, Farbton, Hex, Palette, Regenbogen) für Totem-Pop und Hit-Partikel",
-                    "Akzent, Hintergrund und GUI-Farbe: jetzt auch eigene Farbe mit dem Farbwähler (+ Feld)",
-                    "Neuer Tab \u0027Glint\u0027: eigene Glints bauen, auswählen und Stärke, Helligkeit, Tempo direkt einstellen",
-                    "Glint-Stärke bis 300 % und Helligkeit bis 300 % - viel stärker als vorher"
+                    "Update-Suche findet neue Versionen jetzt sofort (vorher bis zu 5 Minuten Verzögerung durch GitHub-Cache)",
+                    "\u0027Neueste Version\u0027-Meldung kommt nicht mehr mehrfach im Chat"
                 ]
 }
