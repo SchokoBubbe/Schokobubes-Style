@@ -1,9 +1,13 @@
 {
-    "version":  "1.10.3",
+    "version":  "1.11.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.3.jar",
-    "sha256":  "15416e739e50655b91f51b81c3421f700279e72bcbefd9bc256042eecfd9c9c4",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.11.0.jar",
+    "sha256":  "247553d5814fcbd1b8eb338f28313f607851600eed24d33b287a7e7d77325f71",
     "changes":  [
-                    "SchokoBube-Knopf oben links im Titel- und Pausemenü kann man jetzt ausschalten (Einstellungen → Updates-Spalte)"
+                    "Sounds bis 300 % Lautstärke - Hit- und Damage-Sounds stehen jetzt automatisch auf 200 %, so laut wie die Original-Sounds",
+                    "Neuer Tab \u0027Totems\u0027: Höhe und Größe des Totems in der Hand",
+                    "Totem-Pop-Partikel: Farbe (auch Regenbogen), Größe und Menge",
+                    "Hit-Partikel: Farbe, Größe und Menge",
+                    "\u0027Einstellungen\u0027 heißt jetzt \u0027Optionen\u0027 (Platz für den neuen Tab)"
                 ]
 }
