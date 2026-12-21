@@ -1,13 +1,9 @@
 {
-    "version":  "1.11.0",
+    "version":  "1.11.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.11.0.jar",
-    "sha256":  "247553d5814fcbd1b8eb338f28313f607851600eed24d33b287a7e7d77325f71",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.11.1.jar",
+    "sha256":  "0ee0d70d3471344d5d289ec1aa39f8e2a258d3886c48218e6c8d081d059beb59",
     "changes":  [
-                    "Sounds bis 300 % Lautstärke - Hit- und Damage-Sounds stehen jetzt automatisch auf 200 %, so laut wie die Original-Sounds",
-                    "Neuer Tab \u0027Totems\u0027: Höhe und Größe des Totems in der Hand",
-                    "Totem-Pop-Partikel: Farbe (auch Regenbogen), Größe und Menge",
-                    "Hit-Partikel: Farbe, Größe und Menge",
-                    "\u0027Einstellungen\u0027 heißt jetzt \u0027Optionen\u0027 (Platz für den neuen Tab)"
+                    "Totems-Tab schöner: animierte Vorschau mit Arm und Totem, Live-Vorschau für Totem-Pop und Hit-Partikel in deiner Farbe, Größe und Menge"
                 ]
 }
