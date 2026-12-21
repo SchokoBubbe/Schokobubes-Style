@@ -1,9 +1,12 @@
 {
-    "version":  "1.11.1",
+    "version":  "1.12.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.11.1.jar",
-    "sha256":  "0ee0d70d3471344d5d289ec1aa39f8e2a258d3886c48218e6c8d081d059beb59",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.0.jar",
+    "sha256":  "815efcfcdf038ce62869d5c951a09efdfb13196998a4364b7acb29a64aaa622f",
     "changes":  [
-                    "Totems-Tab schöner: animierte Vorschau mit Arm und Totem, Live-Vorschau für Totem-Pop und Hit-Partikel in deiner Farbe, Größe und Menge"
+                    "Neuer Farbwähler (Farbfeld, Farbton, Hex, Palette, Regenbogen) für Totem-Pop und Hit-Partikel",
+                    "Akzent, Hintergrund und GUI-Farbe: jetzt auch eigene Farbe mit dem Farbwähler (+ Feld)",
+                    "Neuer Tab \u0027Glint\u0027: eigene Glints bauen, auswählen und Stärke, Helligkeit, Tempo direkt einstellen",
+                    "Glint-Stärke bis 300 % und Helligkeit bis 300 % - viel stärker als vorher"
                 ]
 }
