@@ -1,10 +1,9 @@
 {
-    "version":  "1.12.2",
+    "version":  "1.12.3",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.2.jar",
-    "sha256":  "4da106087fbda6b93d59835a48078faacf5edae229fab2dc8b753e16cd8815f6",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.3.jar",
+    "sha256":  "45e34b5504615911cd06461288e09c3e3f9355894201fa6c5899197e7e4e7d9b",
     "changes":  [
-                    "Totems-Tab in der Welt: Menü wird schmal und durchsichtig - du siehst deine Totems in beiden Händen live, während du Höhe und Größe änderst",
-                    "Glint-Vorschau wie im Spiel: Glanz wandert so wie in Minecraft, Stärke und Helligkeit sieht man jetzt richtig, plus kleine Inventar-Ansicht"
+                    "Glint-Tab: Knopf \u0027Standard-Glint\u0027 stellt den normalen Minecraft-Glint wieder ein (auch Tempo und Stärke)"
                 ]
 }
