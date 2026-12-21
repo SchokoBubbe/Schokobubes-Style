@@ -1,15 +1,9 @@
 {
-    "version":  "1.10.2",
+    "version":  "1.10.3",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.2.jar",
-    "sha256":  "5f14bff58da4211801f0c52981de94750f9b16bfb67b44326517083a3597d246",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.10.3.jar",
+    "sha256":  "15416e739e50655b91f51b81c3421f700279e72bcbefd9bc256042eecfd9c9c4",
     "changes":  [
-                    "Liquid Glass übernimmt jetzt deine GUI-Farbe (Kacheln, Knöpfe, Ränder, Tooltips)",
-                    "Sounds: Lautstärke-Regler für Hit-, Damage- und Totem-Sounds (auch für Standard)",
-                    "Updates werden auch im laufenden Spiel gefunden",
-                    "Glint: 9 fertige Glints + eigene Glints mit Farbviereck",
-                    "Neuer Tab Sounds: Clap, Ding, Applaus … + eigene .ogg",
-                    "Configs anlegen, wechseln und per Code, Datei oder Mod-.jar teilen",
-                    "Shift+Rechtsklick: Items und Texturen umbenennen"
+                    "SchokoBube-Knopf oben links im Titel- und Pausemenü kann man jetzt ausschalten (Einstellungen → Updates-Spalte)"
                 ]
 }
