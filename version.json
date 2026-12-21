@@ -1,9 +1,10 @@
 {
-    "version":  "1.12.3",
+    "version":  "1.12.4",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.3.jar",
-    "sha256":  "45e34b5504615911cd06461288e09c3e3f9355894201fa6c5899197e7e4e7d9b",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.4.jar",
+    "sha256":  "18923711875436acd2e0b98074d247c440d13077ce4df732b0da68161d50f86c",
     "changes":  [
-                    "Glint-Tab: Knopf \u0027Standard-Glint\u0027 stellt den normalen Minecraft-Glint wieder ein (auch Tempo und Stärke)"
+                    "Eigener Glint ignoriert jetzt Minecrafts Glint-Tempo und -Stärke (Barrierefreiheit) - es gilt nur, was du in der Mod einstellst",
+                    "Minecrafts eigene Glint-Einstellungen werden nicht mehr verstellt; bei Standard-Glint gelten sie wie gewohnt"
                 ]
 }
