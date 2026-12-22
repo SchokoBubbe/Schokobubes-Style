@@ -1,13 +1,11 @@
 {
-    "version":  "1.13.0",
+    "version":  "1.14.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.13.0.jar",
-    "sha256":  "6901d67455eb8390fe8a32abc2738f756477304bd5d05eb56c5e9f38208a8eec",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.14.0.jar",
+    "sha256":  "77b2f8b3ad16adb49542405bc46509b5afa6f6ab3835a73e01cab36469de9d1c",
     "changes":  [
-                    "Eigene Glints: per Ziehen sortieren und direkt im Glint-Tab loeschen",
-                    "Glint-Vorschau: Ruestung und Schwert zusammen in einem Bild",
-                    "Zuruecksetzen-Knopf in den Tabs",
-                    "Neue echte Sounds: Klatschen, Ohrfeige, Schnipsen, Punch, Hitmarker, Applaus, Glocke, Boom und mehr",
-                    "Sterne in der Styles-Liste entfernt"
+                    "Totems-Tab: Totem wird in der Welt immer live angezeigt, auch ohne Totem in der Hand",
+                    "Totems-Tab: gezeichnete Vorschau auch im Spiel",
+                    "Zwei Farben fuer Totem-Pop und Hit-Partikel"
                 ]
 }
