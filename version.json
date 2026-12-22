@@ -1,11 +1,13 @@
 {
-    "version":  "1.12.6",
+    "version":  "1.13.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.12.6.jar",
-    "sha256":  "d5a1699d19a1e999be13fca0fefbe9b7893e347cd6a28906d495dc17b516f1d5",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.13.0.jar",
+    "sha256":  "6901d67455eb8390fe8a32abc2738f756477304bd5d05eb56c5e9f38208a8eec",
     "changes":  [
-                    "Totem-Höhe/-Größe wirkt jetzt auch bei Server-Totems (eigene Items mit Totem-Wirkung)",
-                    "Totems-Tab zeigt an, ob die Anpassung auf dein Totem wirkt",
-                    "Info-Kasten im Totems-Tab entfernt"
+                    "Eigene Glints: per Ziehen sortieren und direkt im Glint-Tab loeschen",
+                    "Glint-Vorschau: Ruestung und Schwert zusammen in einem Bild",
+                    "Zuruecksetzen-Knopf in den Tabs",
+                    "Neue echte Sounds: Klatschen, Ohrfeige, Schnipsen, Punch, Hitmarker, Applaus, Glocke, Boom und mehr",
+                    "Sterne in der Styles-Liste entfernt"
                 ]
 }
