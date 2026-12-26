@@ -1,27 +1,25 @@
 {
-    "version":  "1.17.0",
+    "version":  "1.18.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.17.0.jar",
-    "sha256":  "a7d159685fc204e9329ef31a3e044095d40e48f0e6d32090e3666cc279c08f81",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.18.0.jar",
+    "sha256":  "ccd944bed96c9f0b6dd15030f58b2fe6d957b45bb68d6a84e023f9384b47832f",
     "builds":  {
                    "26.1":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.17.0.jar",
-                                "sha256":  "bd055b450185f6940de84fbb082cf808e9f51f7026a94b1f322d5abff2488f74"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.18.0.jar",
+                                "sha256":  "bc6c77e944470c4b497df168dd07f7dd7b8977b6f082b4f8beb0c1c92254568f"
                             },
                    "26.2":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.17.0.jar",
-                                "sha256":  "5c2a23d1a5c9e55521c538f6e700afe138a9e1d201e0fe7ee6a21b848aa47c2a"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.18.0.jar",
+                                "sha256":  "21f384004fb4969397ec018c52424d9f9920898c0656caa52c775a7a0475337d"
                             },
                    "26.3":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.17.0.jar",
-                                "sha256":  "84fa19571e0a7f3ede0bf9ceccf2836dc01da1889649b9afc9553545cbd71776"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.18.0.jar",
+                                "sha256":  "87a883d952e3d25efcf15e4a7c4e11c018599e42165ed6ef2dff18cfebeac67f"
                             }
                },
     "changes":  [
-                    "Mod gibt es jetzt auch als Jar für Minecraft 26.1, 26.2 und 26.3",
-                    "Abbau: neuer Tab Selber malen, jede der 10 Stufen einzeln malbar",
-                    "Fertige Muster als Vorlage nehmen und ändern",
-                    "Sounds lassen sich aus der Liste entfernen und zurückholen",
-                    "Knopf Anwenden entfernt, Fertig macht alles"
+                    "Teilen: jetzt gehen alle deine Packs mit (umschaltbar auf nur benutzte)",
+                    "Teilen: Totem, Abbau-Effekt und gemalte Muster kommen beim Freund mit an",
+                    "Export und Import laufen im Hintergrund mit Prozent-Anzeige"
                 ]
 }
