@@ -1,25 +1,24 @@
 {
-    "version":  "1.19.0",
+    "version":  "1.19.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.19.0.jar",
-    "sha256":  "de3d4a67d825d5f8508a68eed09052599decafce6dd912d2f5ef809038611a11",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.19.1.jar",
+    "sha256":  "5e91825093f1dc52a10986c068775ee88b95407c04a4176a831d8914996de928",
     "builds":  {
                    "26.1":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.19.0.jar",
-                                "sha256":  "83b568f8ec25046d9cba061947bf6bb5f6a1455aa40da69d93f865622faa8edd"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.19.1.jar",
+                                "sha256":  "70846124bdb1240719673dded5c17fa70ede1a7e5eff7299325106224fc0ab46"
                             },
                    "26.2":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.19.0.jar",
-                                "sha256":  "cb30ade16cc6d1b094cfc2f60d83ac2cdecb00d1d04e8deb75bcf60df1c7f66d"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.19.1.jar",
+                                "sha256":  "d36c6aa3814cf34e9aa47a9c4285e9a1c64fc2c9d770d645943748132489f0cb"
                             },
                    "26.3":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.19.0.jar",
-                                "sha256":  "0261072c6736c6e21c768c958b8184730f7cc77251783a5d0ca441bb5c92ea9d"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.19.1.jar",
+                                "sha256":  "7bc14f2a7a9a049bd24991aaed1c98f433578040b001f31298620fc2e96b472f"
                             }
                },
     "changes":  [
-                    "Crystals: alle Vorschauen in 3D wie im Spiel, und sie drehen sich",
-                    "Tabs oben lassen sich nach links und rechts ziehen",
-                    "Optionen: Farben und Aussehen entfernt, dafuer gibt es den Tab Aussehen"
+                    "Absturz behoben: Netherite- und Diamant-Bereich in Minecraft 26.2 und 26.3",
+                    "Geht eine 3D-Vorschau nicht, kommt jetzt ein Bild statt eines Absturzes"
                 ]
 }
