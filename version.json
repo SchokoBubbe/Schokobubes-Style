@@ -1,12 +1,11 @@
 {
-    "version":  "1.15.0",
+    "version":  "1.16.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.15.0.jar",
-    "sha256":  "1266d12cb3bacf26aed7a18cd4b6bf685eff97f58df1b752749a5afdc4ad7ec0",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.16.0.jar",
+    "sha256":  "eaeca0bd4bb18a1f38284df8d6c5375b52aa6e04abfa6455f3ffdfd1b59ae629",
     "changes":  [
-                    "Neuer Tab Abbau: eigenes Muster auf dem Block beim Abbauen (Vierecke, Ringe, Risse und mehr) mit zwei Farben",
-                    "Bruchstuecke: Farbe, Groesse, Menge und Flugweite",
-                    "Eigener Abbau-Sound mit Lautstaerke",
-                    "Menue und Tabs breiter und groesser"
+                    "Abbau-Tab: eigene Muster selbst malen, speichern, bearbeiten und loeschen",
+                    "Mal-Editor mit Pinsel, Radierer, Fuellen, Spiegeln und Rueckgaengig",
+                    "Sechs Arten, wie sich dein Muster ausbreitet"
                 ]
 }
