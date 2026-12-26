@@ -1,11 +1,27 @@
 {
-    "version":  "1.16.0",
+    "version":  "1.17.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.16.0.jar",
-    "sha256":  "eaeca0bd4bb18a1f38284df8d6c5375b52aa6e04abfa6455f3ffdfd1b59ae629",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.17.0.jar",
+    "sha256":  "a7d159685fc204e9329ef31a3e044095d40e48f0e6d32090e3666cc279c08f81",
+    "builds":  {
+                   "26.1":  {
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.17.0.jar",
+                                "sha256":  "bd055b450185f6940de84fbb082cf808e9f51f7026a94b1f322d5abff2488f74"
+                            },
+                   "26.2":  {
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.17.0.jar",
+                                "sha256":  "5c2a23d1a5c9e55521c538f6e700afe138a9e1d201e0fe7ee6a21b848aa47c2a"
+                            },
+                   "26.3":  {
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.17.0.jar",
+                                "sha256":  "84fa19571e0a7f3ede0bf9ceccf2836dc01da1889649b9afc9553545cbd71776"
+                            }
+               },
     "changes":  [
-                    "Abbau-Tab: eigene Muster selbst malen, speichern, bearbeiten und loeschen",
-                    "Mal-Editor mit Pinsel, Radierer, Fuellen, Spiegeln und Rueckgaengig",
-                    "Sechs Arten, wie sich dein Muster ausbreitet"
+                    "Mod gibt es jetzt auch als Jar für Minecraft 26.1, 26.2 und 26.3",
+                    "Abbau: neuer Tab Selber malen, jede der 10 Stufen einzeln malbar",
+                    "Fertige Muster als Vorlage nehmen und ändern",
+                    "Sounds lassen sich aus der Liste entfernen und zurückholen",
+                    "Knopf Anwenden entfernt, Fertig macht alles"
                 ]
 }
