@@ -1,11 +1,12 @@
 {
-    "version":  "1.14.0",
+    "version":  "1.15.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.14.0.jar",
-    "sha256":  "77b2f8b3ad16adb49542405bc46509b5afa6f6ab3835a73e01cab36469de9d1c",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.15.0.jar",
+    "sha256":  "1266d12cb3bacf26aed7a18cd4b6bf685eff97f58df1b752749a5afdc4ad7ec0",
     "changes":  [
-                    "Totems-Tab: Totem wird in der Welt immer live angezeigt, auch ohne Totem in der Hand",
-                    "Totems-Tab: gezeichnete Vorschau auch im Spiel",
-                    "Zwei Farben fuer Totem-Pop und Hit-Partikel"
+                    "Neuer Tab Abbau: eigenes Muster auf dem Block beim Abbauen (Vierecke, Ringe, Risse und mehr) mit zwei Farben",
+                    "Bruchstuecke: Farbe, Groesse, Menge und Flugweite",
+                    "Eigener Abbau-Sound mit Lautstaerke",
+                    "Menue und Tabs breiter und groesser"
                 ]
 }
