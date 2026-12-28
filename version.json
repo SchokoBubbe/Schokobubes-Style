@@ -1,24 +1,26 @@
 {
-    "version":  "1.19.1",
+    "version":  "1.20.0",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.19.1.jar",
-    "sha256":  "5e91825093f1dc52a10986c068775ee88b95407c04a4176a831d8914996de928",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.20.0.jar",
+    "sha256":  "4f4f97a61abb56c72a92ea13e714a4a4f4ec4939438444360f6c4a81a99b8da8",
     "builds":  {
                    "26.1":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.19.1.jar",
-                                "sha256":  "70846124bdb1240719673dded5c17fa70ede1a7e5eff7299325106224fc0ab46"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.20.0.jar",
+                                "sha256":  "bc75eec6da2f317c8499853e6732465ac1a3e690c173d736da7cfb7a7f03bb1a"
                             },
                    "26.2":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.19.1.jar",
-                                "sha256":  "d36c6aa3814cf34e9aa47a9c4285e9a1c64fc2c9d770d645943748132489f0cb"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.20.0.jar",
+                                "sha256":  "da2b39b6ce032d61084f432dc979ff30b7ac2985795cecb511c5a0f24aed9e22"
                             },
                    "26.3":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.19.1.jar",
-                                "sha256":  "7bc14f2a7a9a049bd24991aaed1c98f433578040b001f31298620fc2e96b472f"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.20.0.jar",
+                                "sha256":  "c6fc49766913a6175e37a61e8c2349564300753c751d53bf8dcea916ba63c54c"
                             }
                },
     "changes":  [
-                    "Absturz behoben: Netherite- und Diamant-Bereich in Minecraft 26.2 und 26.3",
-                    "Geht eine 3D-Vorschau nicht, kommt jetzt ein Bild statt eines Absturzes"
+                    "Das automatische Pack steht nicht mehr in deinen Resource Packs",
+                    "Standard ist jetzt wirklich Standard, kein fremdes Schwert mehr",
+                    "Deine Items startet nur noch mit den PvP-Basics",
+                    "Ganze Ruestungen (Gold, Eisen, Ketten, Kupfer) auf einmal hinzufuegen"
                 ]
 }
