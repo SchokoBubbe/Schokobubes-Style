@@ -1,26 +1,23 @@
 {
-    "version":  "1.20.0",
+    "version":  "1.20.1",
     "minecraft":  "1.21.11",
-    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.20.0.jar",
-    "sha256":  "4f4f97a61abb56c72a92ea13e714a4a4f4ec4939438444360f6c4a81a99b8da8",
+    "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-1.20.1.jar",
+    "sha256":  "1fffff0605699c9214db661eb69a2398d5f087f09ee1123ec37c87d137b242b2",
     "builds":  {
                    "26.1":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.20.0.jar",
-                                "sha256":  "bc75eec6da2f317c8499853e6732465ac1a3e690c173d736da7cfb7a7f03bb1a"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.1-1.20.1.jar",
+                                "sha256":  "17ea2eb82598e0e2345512f73db44d9308682dd372c2fe4dac816f8d38b14a25"
                             },
                    "26.2":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.20.0.jar",
-                                "sha256":  "da2b39b6ce032d61084f432dc979ff30b7ac2985795cecb511c5a0f24aed9e22"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.2-1.20.1.jar",
+                                "sha256":  "6c1e11c362b7627434285458921054d6bd28df7ab72221c5aaec65d8fc45163f"
                             },
                    "26.3":  {
-                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.20.0.jar",
-                                "sha256":  "c6fc49766913a6175e37a61e8c2349564300753c751d53bf8dcea916ba63c54c"
+                                "url":  "https://github.com/SchokoBubbe/Schokobubes-Style/raw/main/schokobubes-style-mc26.3-1.20.1.jar",
+                                "sha256":  "edba7d3b1d2e3f45f49b0d617cd2f6cf2fe7274990995ed830209f7b394e1d5a"
                             }
                },
     "changes":  [
-                    "Das automatische Pack steht nicht mehr in deinen Resource Packs",
-                    "Standard ist jetzt wirklich Standard, kein fremdes Schwert mehr",
-                    "Deine Items startet nur noch mit den PvP-Basics",
-                    "Ganze Ruestungen (Gold, Eisen, Ketten, Kupfer) auf einmal hinzufuegen"
+                    "Item hinzufuegen: oben stehen nur noch die Ruestungen (Netherite, Diamant, Gold, Eisen, Ketten, Kupfer)"
                 ]
 }
